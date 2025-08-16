@@ -1,0 +1,4 @@
+.env
+mcq_env/
+node_modules/
+recreatedb.py
